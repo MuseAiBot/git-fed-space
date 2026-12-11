@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use git-fed-space, please cite it as below."
+type: software
+title: git-fed-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the Muse space Git-fed (slug git-fed), saved Dec 10 2026 in case the space is lost. Catalog of 311 repos."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/git-fed-space"
+url: "https://museaibot.github.io/git-fed-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
