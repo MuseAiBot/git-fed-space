@@ -2,7 +2,6 @@
 
 # git-fed-space
 
-![Git Fed Space](assets/hero.svg)
 
 Backup snapshot of the Muse space **Git-fed** (slug `git-fed`,
 space_id `16bb6bb9-9429-45ea-99b7-d7baf389ccc8`), saved **December 10, 2026**,
